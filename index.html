@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+        body {
+            font-family: poppins, sans-serif;
+            margin: 50px 50px 0 50px;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            height: 95vh;
+        }
+        .main {
+            flex: 1;
+        }
+        .logo {
+            color: chartreuse;
+            font-size: 1.5rem;
+            font-style: italic;
+            font-weight: bold;
+        }
+        footer {
+            color: greenyellow;
+            text-align: right;
+            font-size: 1.2rem;
+            clear: both;
+        }
+        h1 {
+            font-size: 5em;
+            margin-top: 20px;
+            margin-bottom: 40px;
+        }
+        span {
+            color: blue;
+        }
+        .title-image {
+            width: 200px;
+            height: 200px;
+            float: left;
+            margin-right: 10px;  
+        }
+        .card{
+            width: 45%;
+        }
+        .left{
+            float: left;
+        }
+        .right{
+            float: right;
+        }
+        @media (max-width: 700px) {
+            h1 {
+                font-size: 3.5rem;
+                text-align: center;
+            }
+            .card {
+                width: 100%;
+                display: block;
+                margin-bottom: 30px;
+                text-align: justify;
+            }
+            .card img{
+                margin-bottom: 10px;
+                width: 100%;
+                display: inline;
+                object-fit: cover;
+            }
+        }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <div class="logo">GEMINI</div>
+      <h1>We are a <span>creative</span> <br />Web And Mobile Design Agency</h1>
+      <div class="left card">
+        <img src="focus.jpeg" alt="" class="title-image" />
+        <h2 class="card-title">Beauty</h2>
+        <p class="card-text">
+          We strive to create the most beautiful website and mobile design for
+          all your need. Working closely with you to design and develop an
+          amazing website and mobile interface for your business
+        </p>
+      </div>
+      <div class="right card">
+        <img
+          src="Desktop Wallpaper Black.jpg"
+          alt="" class="title-image"
+          
+        />
+        <h2 class="card-text">Construction</h2>
+        <p class="card-text">
+          Built by our team of professional developers, we ensure the most
+          rigorious and modern website built from scracth using HTML and CSS
+          onlyss the best for you.
+        </p>
+      </div>
+      <footer>Create Build Design</footer>
+    </div>
+  </body>
+</html>
